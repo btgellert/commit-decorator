@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "17 10 * * *" # daily, UTC; off the hour because GitHub delays busy slots
   workflow_dispatch:
+  push:
+    paths: [.github/workflows/decorate.yml]
 
 permissions:
   contents: write
