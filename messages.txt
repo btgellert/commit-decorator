@@ -1,0 +1,186 @@
+Fixed a bug I will deny ever writing
+It works on my machine, shipping my machine
+Added more bugs to keep the old ones company
+Removed code I didn't understand. Pray.
+Refactored until it broke in a more elegant way
+TODO: write a better commit message
+Blame the intern (we have no intern)
+Turned it off and on again
+Fixed typo in the typo fix
+Fixed the fix that fixed the previous fix
+This commit is purely decorative
+Making my contribution graph look employed
+Green squares don't grow on trees
+I have no idea why this works
+I have no idea why this stopped working
+Reverted the revert of the revert
+Sacrificed a semicolon to the compiler gods
+The code was like this when I got here
+git commit -m "git commit"
+Updated nothing, with great confidence
+Somebody had to do it, and it was a cron job
+A robot wrote this and it wants a raise
+Beep boop, I am definitely a human developer
+Taught the computer a new way to be wrong
+Deleted the tests so they can't fail anymore
+Tests pass if you don't run them
+Added a comment explaining the other comment
+The comment lies, the code lies more
+Renamed variable from x to xx for clarity
+Renamed everything to thing
+Spent 6 hours to save 5 minutes
+Automated the thing that took 10 seconds
+Fixed race condition, probably, maybe, race you
+There are 2 hard problems and I found 3
+Off by one, again, or was it two
+Cache invalidated my feelings
+Naming things is hard, so I named it stuff
+Coffee in, code out
+Out of coffee, expect syntax errors
+Code written before coffee, review accordingly
+Friday deploy, what could possibly go wrong
+Deploying on Friday like a true optimist
+Monday me will hate Friday me
+Sorry, future me
+Past me was an idiot
+Present me is not much better
+Appeased the linter with a small offering
+The linter and I are no longer on speaking terms
+Tabs vs spaces: chose violence
+Added whitespace for dramatic effect
+Removed whitespace, the silence was too loud
+Merged branches of my personality
+Resolved merge conflict by crying
+Force pushed my opinions
+Rebased my life choices
+Cherry-picked only the good excuses
+Stashed my problems for later
+git blame says it was me, git is mistaken
+Detached HEAD, seeking therapy
+Commit early, commit often, commit nonsense
+Small commit for man, one giant square for profile
+Added a feature nobody asked for
+Removed a feature nobody noticed
+Documented the bug, it is now a feature
+It's not a bug, it's a surprise
+Promoted bug to senior feature
+Convinced the bug to behave on weekdays
+The bug is in another castle
+Squashed a bug, its family swore revenge
+Hid the bug behind a config flag
+Put the bug in a try block and walked away
+catch (everything) { pretend; }
+Silenced the error, not the problem
+Error handling: thoughts and prayers
+Replaced magic number with a slightly less magic number
+Added 42 because it felt right
+Increased timeout and called it performance tuning
+Added sleep(1000) so I can remove it later
+Performance improved by removing the sleep I added
+Optimized the code that runs once a year
+Premature optimization, mature regret
+Made it faster by doing nothing
+O(n) walked so O(n squared) could crawl
+Recursion: see Recursion
+Fixed infinite loop. Fixed infinite loop. Fixed
+Downloaded more RAM
+Cleared the cache and my conscience
+Works in production, terrifies in development
+Tested in production like a professional daredevil
+Staging is just production with less screaming
+The server is fine, it's just resting
+Restarted the server and my will to live
+DNS. It's always DNS.
+Blamed DNS preemptively
+YAML indentation took my afternoon
+Added one space to YAML and held my breath
+CI is red, so is my face
+CI is green, do not touch anything
+Fixed CI, attempt 47
+Please work this time
+Ok this time for real
+final_final_v2_REALLY_final
+This is the last commit, said every commit ever
+WIP: Work In Panic
+WIP: Waiting In Pyjamas
+Minor changes (rewrote everything)
+Major changes (fixed a comma)
+Lorem ipsum but make it code
+Here be dragons, I fed them
+Added dragon repellent
+The hamsters powering the server got a new wheel
+Updated dependencies and regretted it instantly
+Removed a dependency, gained inner peace
+Installed a package to check if a number is even
+node_modules is now visible from space
+Upgraded to latest, downgraded to sane
+Copied from the internet, understood none of it
+Asked a rubber duck, it judged me
+The rubber duck has approved this change
+The duck rejected this but I merged anyway
+Code review: looks good to me, I did not look
+LGTM stands for Let's Gamble, Try Merging
+Peer reviewed by my cat
+The cat walked on the keyboard, keeping it
+My dog ate the original commit
+Wrote this at 3am, do not judge
+Dreamed the solution, forgot it, committed anyway
+Meeting could have been a commit
+This commit could have been an email
+Escaped a meeting to push this
+Agile: changed my mind in two week sprints
+Estimated 1 day, delivered in 1 sprint
+Story points are made up and so is this
+Scope creep has entered the chat
+Requirements changed while I was typing
+The client wants it to pop, added popcorn
+Made the logo bigger
+Moved button 1px, expecting a promotion
+Centered a div, updating my resume
+Centered the div vertically too, I am unstoppable
+CSS is awesome and also overflowing
+Added !important because I am important
+z-index: 999999, fight me
+Dark mode: because light attracts bugs
+Regex added, now we have two problems
+Wrote a regex, lost the ability to read it
+Timezones were a mistake
+Handled leap year, forgot leap second
+Unicode broke it, emoji fixed nothing
+null is not a personality
+undefined behavior, well defined panic
+Segfault is just the program taking a nap
+Freed the memory, it was never happy here
+Pointer pointed at something, we don't talk about it
+Converted spaghetti code into lasagna code
+Added another layer of abstraction to hide the shame
+Factory for building factories is now operational
+Singleton seeks another singleton
+Dependency injected, patient is stable
+Microservices: now the bug is distributed
+Put it in the cloud, it's someone else's problem
+Containerized my confusion so it runs anywhere
+Kubernetes did something, nobody knows what
+Added AI, removed the I
+Rewrote it in Rust in my imagination
+Python indented me into a corner
+Java: added 40 lines to say hello
+JavaScript said "1" + 1 = 11 and I accepted it
+PHP, please don't ask
+Exited vim, a historic day
+Still trying to exit vim
+Committed from inside vim, send help
+Legacy code touched, the ancestors are angry
+Don't touch this, it's load-bearing
+Removed load-bearing comment, restored it quickly
+Temporary fix, expected lifetime 12 years
+Quick hack, now critical infrastructure
+Technical debt: added to the tab
+Paid off technical debt with more technical debt
+Nothing to see here, move along
+Keeping the streak alive on life support
+Today's square is brought to you by cron
+Scheduled enthusiasm
+Another day, another green square
+Painting the graph, one pixel at a time
+I came, I saw, I committed
